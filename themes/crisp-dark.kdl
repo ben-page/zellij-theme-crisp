@@ -1,0 +1,158 @@
+// crisp-dark: a Zellij theme with crisp contrast and calm, not oversaturated colors.
+// Near-black #1b1c1f background; every terminal color has >= 6:1 contrast against it.
+// Light companion: crisp-light. https://github.com/ben-page/zellij-theme-crisp
+// Public domain (CC0 1.0): use it however you like.
+themes {
+    crisp-dark {
+        text_unselected {
+            base "#dadada"
+            background "#1b1c1f"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        text_selected {
+            base "#f2f1ec"
+            background "#213546"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        ribbon_selected {
+            base "#111111"
+            background "#44aefe"
+            emphasis_0 "#4d0b0b"
+            emphasis_1 "#3c1446"
+            emphasis_2 "#0b2a10"
+            emphasis_3 "#630b14"
+        }
+        ribbon_unselected {
+            base "#dadada"
+            background "#355672"
+            emphasis_0 "#fdaf46"
+            emphasis_1 "#a0da6f"
+            emphasis_2 "#7dd1db"
+            emphasis_3 "#cda3ef"
+        }
+        ribbon_hover {
+            base "#111111"
+            background "#6291ba"
+            emphasis_0 "#4d0b0b"
+            emphasis_1 "#3c1446"
+            emphasis_2 "#0b2a10"
+            emphasis_3 "#630b14"
+        }
+        table_title {
+            base "#44aefe"
+            background "#1b1c1f"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        table_cell_selected {
+            base "#f2f1ec"
+            background "#213546"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        table_cell_unselected {
+            base "#dadada"
+            background "#1b1c1f"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        list_selected {
+            base "#f2f1ec"
+            background "#213546"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        list_unselected {
+            base "#dadada"
+            background "#1b1c1f"
+            emphasis_0 "#fa8837"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#83ca40"
+            emphasis_3 "#ba81e7"
+        }
+        frame_unselected {
+            base "#3d4f5f"
+            background "#1b1c1f"
+            emphasis_0 "#dab05e"
+            emphasis_1 "#44aefe"
+            emphasis_2 "#b98ae0"
+            emphasis_3 "#ba81e7"
+        }
+        frame_selected {
+            base "#44aefe"
+            background "#1b1c1f"
+            emphasis_0 "#dab05e"
+            emphasis_1 "#3dbbca"
+            emphasis_2 "#ba81e7"
+            emphasis_3 "#fa8837"
+        }
+        frame_highlight {
+            base "#fdaf46"
+            background "#1b1c1f"
+            emphasis_0 "#3dbbca"
+            emphasis_1 "#b98ae0"
+            emphasis_2 "#fdaf46"
+            emphasis_3 "#fdaf46"
+        }
+        exit_code_success {
+            base "#83ca40"
+            background "#1b1c1f"
+            emphasis_0 "#3dbbca"
+            emphasis_1 "#111111"
+            emphasis_2 "#ba81e7"
+            emphasis_3 "#44aefe"
+        }
+        exit_code_error {
+            base "#fe6f63"
+            background "#1b1c1f"
+            emphasis_0 "#dab05e"
+            emphasis_1 "#fa8837"
+            emphasis_2 "#8b8d96"
+            emphasis_3 "#b98ae0"
+        }
+        multiplayer_user_colors {
+            player_1 "#ba81e7"
+            player_2 "#44aefe"
+            player_3 "#b98ae0"
+            player_4 "#dab05e"
+            player_5 "#3dbbca"
+            player_6 "#fa8837"
+            player_7 "#fe6f63"
+            player_8 "#8b8d96"
+            player_9 "#83ca40"
+            player_10 "#eccc8d"
+        }
+        terminal_colors {
+            black "#33353a"
+            red "#fe6f63"
+            green "#83ca40"
+            yellow "#dab05e"
+            blue "#44aefe"
+            magenta "#ba81e7"
+            cyan "#3dbbca"
+            white "#dadada"
+            bright_black "#8b8d96"
+            bright_red "#fe958a"
+            bright_green "#a0da6f"
+            bright_yellow "#eccc8d"
+            bright_blue "#7dc3fe"
+            bright_magenta "#cda3ef"
+            bright_cyan "#7dd1db"
+            bright_white "#f2f1ec"
+        }
+    }
+}

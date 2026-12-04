@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="428" viewBox="0 0 736 428" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<title>crisp-light Zellij theme preview</title>
+<rect width="736" height="428" rx="8" fill="#eeeeeb"/>
+<text x="14.0" y="28.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold"> Zellij (crisp) </tspan></text>
+<polygon points="148.9,14 216.3,14 223.9,24.0 216.3,34 148.9,34 156.5,24.0" fill="#0267a3"/>
+<text x="157.3" y="28.4" xml:space="preserve"><tspan fill="#ffffff" font-weight="bold">editor</tspan></text>
+<polygon points="224.8,14 334.3,14 341.9,24.0 334.3,34 224.8,34 232.3,24.0" fill="#99bad7"/>
+<text x="233.2" y="28.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">server-logs</tspan></text>
+<polygon points="342.8,14 401.8,14 409.4,24.0 401.8,34 342.8,34 350.4,24.0" fill="#afd4f5"/>
+<text x="351.2" y="28.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">tests</tspan></text>
+<polygon points="410.2,14 460.8,14 468.4,24.0 460.8,34 410.2,34 417.8,24.0" fill="#99bad7"/>
+<text x="418.6" y="28.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">docs</tspan></text>
+<rect x="18.2" y="44.0" width="699.7" height="340.0" rx="3" fill="none" stroke="#0267a3" stroke-width="1.5"/>
+<rect x="30.9" y="34.0" width="59.0" height="20" fill="#eeeeeb"/>
+<text x="30.9" y="48.4" xml:space="preserve"><tspan fill="#0267a3" font-weight="bold"> fish </tspan></text>
+<text x="30.9" y="68.4" xml:space="preserve"><tspan fill="#4e5157">$ </tspan><tspan fill="#1c1e22">git status</tspan></text>
+<text x="30.9" y="88.4" xml:space="preserve"><tspan fill="#1c1e22">On branch </tspan><tspan fill="#1d6717">main</tspan></text>
+<text x="30.9" y="108.4" xml:space="preserve"><tspan fill="#1c1e22">Changes not staged for commit:</tspan></text>
+<text x="30.9" y="128.4" xml:space="preserve"><tspan fill="#ac2220">        modified:   src/main.rs</tspan></text>
+<text x="30.9" y="148.4" xml:space="preserve"><tspan fill="#1c1e22">Untracked files:</tspan></text>
+<text x="30.9" y="168.4" xml:space="preserve"><tspan fill="#ac2220">        notes.md</tspan></text>
+<text x="30.9" y="188.4" xml:space="preserve"><tspan fill="#4e5157">$ </tspan><tspan fill="#1c1e22">ls --color</tspan></text>
+<text x="30.9" y="208.4" xml:space="preserve"><tspan fill="#1654b7" font-weight="bold">build/  </tspan><tspan fill="#1654b7" font-weight="bold">docs/  </tspan><tspan fill="#1d6717" font-weight="bold">run.sh  </tspan><tspan fill="#1b626b">link -&gt; target  </tspan><tspan fill="#1c1e22">Cargo.toml  </tspan><tspan fill="#ac2220" font-weight="bold">archive.tar.gz</tspan></text>
+<rect x="30.9" y="234.0" width="16.9" height="20" fill="#1c1e22"/>
+<rect x="51.9" y="234.0" width="16.9" height="20" fill="#ac2220"/>
+<rect x="73.0" y="234.0" width="16.9" height="20" fill="#1d6717"/>
+<rect x="94.1" y="234.0" width="16.9" height="20" fill="#705419"/>
+<rect x="115.2" y="234.0" width="16.9" height="20" fill="#1654b7"/>
+<rect x="136.2" y="234.0" width="16.9" height="20" fill="#8526bd"/>
+<rect x="157.3" y="234.0" width="16.9" height="20" fill="#1b626b"/>
+<rect x="178.4" y="234.0" width="16.9" height="20" fill="#c4c3bd"/>
+<text x="207.9" y="248.4" xml:space="preserve"><tspan fill="#4e5157">normal colors</tspan></text>
+<rect x="30.9" y="254.0" width="16.9" height="20" fill="#4e5157"/>
+<rect x="51.9" y="254.0" width="16.9" height="20" fill="#c02826"/>
+<rect x="73.0" y="254.0" width="16.9" height="20" fill="#23741c"/>
+<rect x="94.1" y="254.0" width="16.9" height="20" fill="#80601d"/>
+<rect x="115.2" y="254.0" width="16.9" height="20" fill="#1b5fcd"/>
+<rect x="136.2" y="254.0" width="16.9" height="20" fill="#962bd5"/>
+<rect x="157.3" y="254.0" width="16.9" height="20" fill="#216e78"/>
+<rect x="178.4" y="254.0" width="16.9" height="20" fill="#ffffff"/>
+<text x="207.9" y="268.4" xml:space="preserve"><tspan fill="#4e5157">bright colors</tspan></text>
+<text x="30.9" y="308.4" xml:space="preserve"><tspan fill="#ac2220">error </tspan><tspan fill="#705419">warning </tspan><tspan fill="#1d6717">ok </tspan><tspan fill="#1654b7">info </tspan><tspan fill="#8526bd">note </tspan><tspan fill="#1b626b">hint </tspan><tspan fill="#4e5157">comment</tspan></text>
+<text x="30.9" y="328.4" xml:space="preserve"><tspan fill="#c02826" font-weight="bold">bold red </tspan><tspan fill="#23741c" font-weight="bold">bold green </tspan><tspan fill="#80601d" font-weight="bold">bold yellow </tspan><tspan fill="#1b5fcd" font-weight="bold">bold blue </tspan><tspan fill="#962bd5" font-weight="bold">bold magenta </tspan><tspan fill="#216e78" font-weight="bold">bold cyan</tspan></text>
+<text x="14.0" y="408.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold"> Ctrl +</tspan></text>
+<polygon points="81.4,394 132.0,394 139.6,404.0 132.0,414 81.4,414 89.0,404.0" fill="#0267a3"/>
+<text x="89.9" y="408.4" xml:space="preserve"><tspan fill="#ffffff" font-weight="bold">LOCK</tspan></text>
+<polygon points="140.4,394 191.0,394 198.6,404.0 191.0,414 140.4,414 148.0,404.0" fill="#99bad7"/>
+<text x="148.9" y="408.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">PANE</tspan></text>
+<polygon points="199.5,394 241.6,394 249.2,404.0 241.6,414 199.5,414 207.0,404.0" fill="#99bad7"/>
+<text x="207.9" y="408.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">TAB</tspan></text>
+<polygon points="250.0,394 317.5,394 325.1,404.0 317.5,414 250.0,414 257.6,404.0" fill="#99bad7"/>
+<text x="258.5" y="408.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">RESIZE</tspan></text>
+<polygon points="325.9,394 401.8,394 409.4,404.0 401.8,414 325.9,414 333.5,404.0" fill="#99bad7"/>
+<text x="334.3" y="408.4" xml:space="preserve"><tspan fill="#1c1e22" font-weight="bold">SESSION</tspan></text>
+</svg>
